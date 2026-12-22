@@ -6,7 +6,7 @@ import sqlite3
 # 【重要】请先执行：import_poetry.py ，另外表结构是没有自增长的
 # 古文观止：没有 poetry_id、dynasty，单独python文件处理
 
-def import_poetry2_gwwz(
+def import_poetry2_gwgz(
     json_file_path: str,
         db_file_path: str,
         batch_size: int = 2000
@@ -89,4 +89,4 @@ def main():
     db_file_path = r"db_file_path.db"
     batch_size = 2000
 
-    import_poetry2_gwwz(json_file_path, db_file_path, batch_size)
+    import_poetry2_gwgz(json_file_path, db_file_path, batch_size)
